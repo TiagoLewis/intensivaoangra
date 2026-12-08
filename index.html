@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Intensivão GCM Angra dos Reis | Instituto Souto</title>
+<meta name="claude:search" content="Página de vendas do Intensivão GCM Angra dos Reis, do Instituto Souto: curso de 45 dias no padrão da banca, com área do aluno, aprovados, preço e perguntas frequentes. Fundo preto com grid militar, painéis inclinados de guardas passando atrás do professor e degradê dourado, laranja e vermelho. Landing page de concurso.">
+<meta name="description" content="Em 45 dias, você estuda somente o necessário, em cima do padrão da banca do concurso. Intensivão GCM Angra dos Reis · Instituto Souto.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="preload" as="image" href="img/ismael-hero.webp" fetchpriority="high">
+<link rel="preload" href="fonts/Degular-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+<style>
+/* VOICE: tático, direto, de quem já vestiu a farda · IDEA: sala de briefing da tropa — grid de mapa, sirene, dossiê da banca
+   PICTURE: Ismael na frente, guardas passando atrás em painéis inclinados · COLOUR: preto, degradê ouro→laranja→vermelho, sirene azul/vermelha
+   TYPE: Degular 700 (títulos) + Inter Display (texto), igual à V2 · LAYOUT: cada dobra com estrutura própria, grids militares em todas */
+@font-face{font-family:"Degular";src:local("Degular Semibold"),local("Degular-Semibold"),url(fonts/Degular-Semibold.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Degular";src:local("Degular Bold"),local("Degular-Bold"),url(fonts/Degular-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Inter Display";src:url(fonts/InterDisplay-Light.woff) format("woff");font-weight:300;font-display:swap}
+@font-face{font-family:"Inter Display";src:url(fonts/InterDisplay-Regular.woff) format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:"Inter Display";src:url(fonts/InterDisplay-Medium.woff) format("woff");font-weight:500;font-display:swap}
+@font-face{font-family:"Inter Display";src:url(fonts/InterDisplay-SemiBold.woff) format("woff");font-weight:600;font-display:swap}
+:root{
+  --bg:#07080b;--card:#0d0f14;--ink:#f4f4f6;--soft:#c8c9d0;--gray:#9a9ca8;--dim:#6b6e7a;
+  --line:rgba(255,255,255,.08);--line2:rgba(255,255,255,.14);
+  --gold:#ffd45a;--orange:#ffa21f;--fire:#ff4a26;--red:#e3161b;--az:#2f5bd3;--vm:#e5443a;
+  --grad:linear-gradient(90deg,#fff0c3 0%,#ffd660 22%,#ffa623 48%,#ff4a26 74%,#d4151b 100%);
+  --grad-btn:linear-gradient(100deg,#ffcf4d 0%,#ffa21f 40%,#ff5a26 75%,#e3161b 100%);
+  --disp:"Degular","Figtree","Inter Display","Helvetica Neue",Arial,sans-serif;
+  --sans:"Inter Display","Inter","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  --ease:cubic-bezier(.22,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,video{display:block;max-width:100%;height:auto}
+img.x{display:none}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--orange);outline-offset:3px}
+.c{width:100%;max-width:1100px;margin:0 auto;padding:0 24px}
+.g{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+h2.g,h3.g,b.g,strong.g,div.g,p.g{width:fit-content;max-width:100%}
+.gm strong.g{width:fit-content}
+.sec{position:relative;padding:92px 0;overflow:hidden;background:#000;isolation:isolate}
+.sec.alt{background:var(--bg)}
+.sec::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:56px 56px,56px 56px,280px 280px,280px 280px;background-position:center top;
+  -webkit-mask-image:radial-gradient(ellipse 80% 70% at 50% 40%,#000 25%,transparent 100%);mask-image:radial-gradient(ellipse 80% 70% at 50% 40%,#000 25%,transparent 100%)}
+.sec::after{content:"";position:absolute;left:50%;top:0;width:900px;height:420px;margin-left:-450px;z-index:-1;pointer-events:none;background:radial-gradient(closest-side,rgba(255,106,26,.11),transparent)}
+.tit{font-family:var(--disp);font-weight:700;font-size:clamp(34px,4.4vw,56px);line-height:1.02;letter-spacing:-.025em;text-wrap:balance}
+.tit.ct{text-align:center;max-width:820px;margin:0 auto}
+.fw{--p:100%;background-image:linear-gradient(90deg,#fff 0 50%,rgba(255,255,255,.16) 50% 100%);background-size:200% 100%;background-position:var(--p) 0;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-box-decoration-break:slice;box-decoration-break:slice}
+.fg{--p:100%;background-image:linear-gradient(90deg,transparent 0 50%,rgba(7,8,11,.78) 50% 100%),var(--grad);background-size:200% 100%,100% 100%;background-position:var(--p) 0,0 0;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-box-decoration-break:slice;box-decoration-break:slice}
+.final .fw{background-image:linear-gradient(90deg,#1a0904 0 50%,rgba(26,9,4,.22) 50% 100%)}
+.lead{margin-top:18px;max-width:640px;font-size:18px;line-height:1.6;color:var(--soft);text-wrap:pretty}
+.lead.ct{margin-left:auto;margin-right:auto;text-align:center}
+.card{position:relative;border-radius:18px;background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.015));border:1px solid var(--line2);overflow:hidden;transition:transform .4s var(--ease),border-color .4s}
+.card::after{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:var(--grad);opacity:.85}
+.card:hover{transform:translateY(-4px);border-color:rgba(255,122,38,.45)}
+.bgmil{position:absolute;inset:0;z-index:-2;pointer-events:none;background:url(img/bg-militar.webp) right center/cover no-repeat;opacity:.22;filter:saturate(.9)}
+.bgmil::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#000 0%,transparent 22%,transparent 70%,#000 100%),linear-gradient(90deg,rgba(0,0,0,.55),transparent 55%)}
+.bgmil.forte{opacity:.5}
+@media (max-width:767px){.bgmil{background-image:url(img/bg-militar-m.webp);background-position:center top}}
+.mira{position:relative}
+.mira>i{position:absolute;width:14px;height:14px;border:0 solid rgba(255,162,31,.75);pointer-events:none;z-index:3}
+.mira>i:nth-child(1){left:-1px;top:-1px;border-width:2px 0 0 2px}.mira>i:nth-child(2){right:-1px;top:-1px;border-width:2px 2px 0 0}
+.mira>i:nth-child(3){left:-1px;bottom:-1px;border-width:0 0 2px 2px}.mira>i:nth-child(4){right:-1px;bottom:-1px;border-width:0 2px 2px 0}
+.btn{text-decoration:none;position:relative;overflow:hidden;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:60px;padding:8px 28px 8px 8px;border-radius:999px;background:var(--grad-btn);color:#1a0700;font:700 19px/1.05 var(--disp);letter-spacing:.01em;text-transform:uppercase;text-align:left;box-shadow:0 14px 40px -10px rgba(255,74,38,.65),inset 0 1px 0 rgba(255,255,255,.5);transition:transform .25s,box-shadow .25s}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.55) 50%,transparent 70%);transform:translateX(-120%);animation:shine 3.6s infinite;z-index:-1}
+@keyframes shine{0%,60%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
+.btn:hover{transform:translateY(-2px);box-shadow:0 20px 50px -10px rgba(255,74,38,.8)}
+.btn .ic{width:44px;height:44px;border-radius:50%;background:rgba(0,0,0,.88);display:grid;place-items:center;color:var(--gold);flex:none}
+.btn .ic svg{width:20px;height:20px}
+.btn.esc{background:#07080b;color:#fff;box-shadow:0 14px 34px rgba(26,9,4,.45)}
+.btn.esc .ic{background:var(--grad-btn);color:#1a0700}
+.ok{list-style:none;display:grid;gap:13px}
+.ok li{display:flex;gap:12px;align-items:flex-start;font-size:17px;line-height:1.45;color:#fff}
+.ok svg{flex:none;width:22px;height:22px;margin-top:1px}
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.js .rv.on{opacity:1;transform:none}
+.dl1{transition-delay:.08s!important}.dl2{transition-delay:.16s!important}.dl3{transition-delay:.24s!important}
+@keyframes up{to{opacity:1;transform:none}}
+@keyframes blink{50%{opacity:.25}}
+@keyframes mq{to{transform:translateX(-50%)}}
+@keyframes mq8{to{transform:translateX(-12.5%)}}
+@media (max-width:767px){.c{padding:0 20px}.sec{padding:70px 0}.tit{font-size:clamp(30px,8.4vw,40px)}.lead{font-size:16.5px}.btn{width:100%;font-size:17px;padding:7px 18px 7px 7px}.btn .ic{width:40px;height:40px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+
+/* ===== seções claras (estilo página de vendas Angra) ===== */
+.sec.light{background:#f5f3ee;color:#0f1016}
+.sec.light::before{background-image:linear-gradient(rgba(15,16,22,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(15,16,22,.05) 1px,transparent 1px),linear-gradient(rgba(15,16,22,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(15,16,22,.07) 1px,transparent 1px)}
+.sec.light::after{background:radial-gradient(closest-side,rgba(255,106,26,.12),transparent)}
+.light .lead,.light p,.sec.light .tri p,.sec.light .bx p,.sec.light .inc p,.sec.light .faq p,.sec.light .vs .comum li{color:#5f6270}
+.sec.light .tri h3,.sec.light .faq summary{color:#0f1016}
+.light .g,.light .fg{background-image:linear-gradient(90deg,#f29a00,#ff4a26 55%,#d0101a)}
+.light .fg{background-image:linear-gradient(90deg,transparent 0 50%,rgba(245,243,238,.82) 50% 100%),linear-gradient(90deg,#f29a00,#ff4a26 55%,#d0101a)}
+.light .fw{background-image:linear-gradient(90deg,#0f1016 0 50%,rgba(15,16,22,.14) 50% 100%)}
+.light .card,.light .tri,.light .bx{background:#fff;border-color:rgba(15,16,22,.09);box-shadow:0 20px 40px -30px rgba(15,16,22,.25)}
+.light .card:hover,.light .bx:hover{border-color:rgba(255,120,30,.45)}
+.light .tri article{border-color:rgba(15,16,22,.09)}
+.light .tri article:hover{background:#fff8f0}
+.light .tri .ic{border:0;background:#0b0c12;box-shadow:0 0 0 4px rgba(255,194,26,.15),0 10px 24px -8px rgba(255,74,38,.6)}
+.light .tri .ic::after{display:none}
+.light .tri .ic svg{stroke:#ffc21a}
+.light .ok li{color:#0f1016}
+.light .red{background:linear-gradient(135deg,#fff7ec,#fff);border:2px solid #ffb35c}
+.light .bx .tela,.light .tela{box-shadow:0 0 0 1px rgba(15,16,22,.12),0 24px 40px -26px rgba(15,16,22,.5)}
+.light .mq-row li{background:#fff;border-color:rgba(15,16,22,.1);color:#0f1016}
+.light .mats h3{color:#0f1016}
+.light .vs{border-color:rgba(15,16,22,.1)}
+.light .vs .comum{background:#fff}
+.light .vs .comum h3{color:#5f6270}.light .vs .comum li{color:#5f6270}
+.light .vs .nosso{background:radial-gradient(400px 260px at 100% 100%,rgba(255,74,38,.35),transparent 70%),#0b0c12;color:#fff;border-left:0}
+.light .vs .nosso h3.g{background-image:var(--grad)}
+.light .vs .nosso li{color:#d3d5dc}
+.light .faq details{background:#fff;border-color:rgba(15,16,22,.09)}
+.light .faq details[open]{border-color:rgba(255,120,30,.4);box-shadow:0 18px 40px -28px rgba(208,16,26,.4)}
+.light .faq p{color:#5f6270}
+.light .mira>i{border-color:#ff7a1f}
+/* divisória (só em duas seções) */
+.notch{position:absolute;top:-1px;left:50%;transform:translateX(-50%);width:min(300px,60vw);height:25px;background:var(--grad-btn);clip-path:polygon(0 0,100% 0,90% 100%,10% 100%);z-index:3;pointer-events:none}
+.notch::before{content:"";position:absolute;inset:0 0 3px;background:#000;clip-path:polygon(0 0,100% 0,90.5% 100%,9.5% 100%)}
+</style>
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="bg-gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe27a"/><stop offset=".5" stop-color="#f2b320"/><stop offset="1" stop-color="#c98a08"/></linearGradient>
+<linearGradient id="bg-fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b2647"/><stop offset="1" stop-color="#090e20"/></linearGradient>
+<symbol id="badge" viewBox="0 0 300 400"><path d="M150 10 Q235 14 288 50 L286 214 Q282 318 150 392 Q18 318 14 214 L12 50 Q65 14 150 10Z" fill="url(#bg-gold)"/><path d="M150 26 Q226 30 272 60 L270 213 Q266 304 150 372 Q34 304 30 213 L28 60 Q74 30 150 26Z" fill="url(#bg-fill)"/><text x="150" y="128" text-anchor="middle" font-family="Oswald,'Arial Narrow',sans-serif" font-weight="700" font-size="40" fill="#fff" letter-spacing="2">GUARDA</text><text x="150" y="246" text-anchor="middle" font-family="Oswald,'Arial Narrow',sans-serif" font-weight="700" font-size="92" fill="url(#bg-gold)">GCM</text><text x="150" y="304" text-anchor="middle" font-family="Oswald,'Arial Narrow',sans-serif" font-weight="700" font-size="26" fill="#fff" letter-spacing="2">ANGRA DOS REIS</text><path d="M110 150 L150 140 L190 150" stroke="url(#bg-gold)" stroke-width="6" fill="none" stroke-linecap="round"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 3l8 3v6c0 5-3.5 8.3-8 9.5C7.5 20.3 4 17 4 12V6z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+</defs></svg>
+
+<!-- ================= FAIXA DO TOPO ================= -->
+<style>
+.aviso{position:relative;z-index:6;background:var(--grad-btn);overflow:hidden;padding:13px 0}
+.aviso::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--az) 0 50%,var(--vm) 50% 100%);animation:sir 1.2s steps(2) infinite;z-index:2}
+@keyframes sir{50%{background:linear-gradient(90deg,var(--vm) 0 50%,var(--az) 50% 100%)}}
+.aviso-t{display:flex;width:max-content;animation:mq 48s linear infinite}
+.aviso span{white-space:nowrap;font:700 13px var(--mono);letter-spacing:.2em;text-transform:uppercase;color:#1a0904}
+.aviso b{display:inline-block;width:7px;height:7px;margin:0 22px;border-radius:50%;background:#1a0904;vertical-align:middle;font-size:0}
+@media (max-width:767px){.aviso{padding:11px 0}.aviso span{font-size:11px;letter-spacing:.14em}}
+</style>
+<div class="aviso" role="note" aria-label="Inscrições até 21/12 · Prova remarcada para 31/01/2027 · 200 vagas + 250 de cadastro reserva"><div class="aviso-t" aria-hidden="true" id="aviso"></div></div>
+
+<!-- ================= HERO ================= -->
+<style>
+.hero{position:relative;overflow:hidden;background:#000;isolation:isolate;text-align:center;padding-top:30px}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);
+  background-size:56px 56px,56px 56px,280px 280px,280px 280px;background-position:center top;
+  -webkit-mask-image:radial-gradient(ellipse 75% 62% at 50% 32%,#000 30%,transparent 100%);mask-image:radial-gradient(ellipse 75% 62% at 50% 32%,#000 30%,transparent 100%)}
+.luz{position:absolute;inset:0;z-index:-1;pointer-events:none;mix-blend-mode:screen;overflow:hidden}
+.luz i{position:absolute;top:-25%;width:70%;height:90%;opacity:0}
+.luz .az{left:-30%;background:radial-gradient(closest-side,rgba(47,91,211,.4),transparent);animation:pisca 2.4s ease-in-out infinite}
+.luz .vm{right:-30%;background:radial-gradient(closest-side,rgba(229,68,58,.36),transparent);animation:pisca 2.4s ease-in-out 1.2s infinite}
+@keyframes pisca{0%,100%{opacity:0}35%,50%{opacity:.55}}
+.hero .rv{opacity:0;transform:translateY(22px);animation:up .9s var(--ease) forwards}
+.hero .dl1{animation-delay:.1s}.hero .dl2{animation-delay:.2s}.hero .dl3{animation-delay:.3s}
+.topo{display:flex;align-items:center;justify-content:center;gap:18px}
+.topo>img{height:34px;width:auto}
+.topo .vl{width:1px;height:38px;background:var(--line2)}
+.gm{display:inline-flex;align-items:center;gap:12px}
+.gcm{position:relative;display:inline-block;flex:none;width:40px;height:54px}
+.gcm svg,.gcm img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 6px 14px rgba(0,0,0,.6))}
+.gcm.ok svg{display:none}
+.g-voa{position:absolute;z-index:5;left:calc(50% + clamp(70px,9vw,120px));top:20%;width:clamp(54px,6vw,86px);height:auto;aspect-ratio:3/4;animation:bob 5s ease-in-out infinite}
+.g-voa svg,.g-voa img{filter:drop-shadow(0 10px 22px rgba(0,0,0,.6)) drop-shadow(0 0 18px rgba(255,194,26,.3))}
+@keyframes bob{50%{translate:0 -10px}}
+.gm span{text-align:left;font:600 13px/1.1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+.gm strong{display:block;margin-top:3px;font-family:var(--disp);font-size:clamp(24px,2.8vw,34px);font-weight:700;letter-spacing:-.01em;line-height:1}
+.hero h1{max-width:980px;margin:24px auto 0;padding:0 24px;font-family:var(--disp);font-weight:700;font-size:clamp(36px,4.8vw,66px);line-height:.96;letter-spacing:-.02em;text-transform:uppercase;text-wrap:balance}
+.hero .sub{max-width:760px;margin:18px auto 0;padding:0 24px;font-size:18.5px;line-height:1.55;color:var(--soft);text-wrap:pretty}
+.hero .sub b{color:#fff;font-weight:600}
+.palco{position:relative;height:clamp(400px,35vw,500px);margin-top:14px}
+.faixa-tropa{--sl:64px;position:absolute;left:0;right:0;bottom:0;height:74%;overflow:hidden;
+  clip-path:polygon(9% 0,91% 0,100% 100%,0 100%);-webkit-clip-path:polygon(9% 0,91% 0,100% 100%,0 100%)}
+.trilho{display:flex;height:100%;width:max-content;animation:mq8 var(--dur,90s) linear infinite}
+.pn{position:relative;flex:none;height:100%;margin-right:calc(var(--sl) * -1 + 8px);clip-path:polygon(var(--sl) 0,100% 0,calc(100% - var(--sl)) 100%,0 100%);-webkit-clip-path:polygon(var(--sl) 0,100% 0,calc(100% - var(--sl)) 100%,0 100%);background:#111}
+.pn img{height:100%;width:auto;min-width:170px;max-width:none;object-fit:cover;object-position:50% 25%;filter:saturate(.85) contrast(1.06)}
+.faixa-tropa::before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;
+  background:radial-gradient(ellipse 30% 70% at 50% 30%,rgba(255,74,38,.42),transparent 70%),
+  linear-gradient(90deg,#000 0%,rgba(0,0,0,.3) 14%,rgba(0,0,0,.1) 30%,rgba(0,0,0,.45) 50%,rgba(0,0,0,.1) 70%,rgba(0,0,0,.3) 86%,#000 100%),
+  linear-gradient(180deg,rgba(0,0,0,.4) 0%,transparent 30%,transparent 62%,#000 100%)}
+.faixa-tropa::after{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;background:repeating-linear-gradient(180deg,rgba(255,255,255,.035) 0 1px,transparent 1px 4px);mix-blend-mode:overlay}
+.brilho{position:absolute;left:50%;top:6%;width:min(720px,80vw);height:70%;transform:translateX(-50%);border-radius:50%;background:radial-gradient(closest-side,rgba(255,74,38,.38),rgba(227,22,27,.12) 55%,transparent);filter:blur(10px);z-index:1;pointer-events:none}
+.ismael{position:absolute;left:50%;bottom:0;z-index:4;height:100%;width:auto;max-width:none;transform:translateX(-50%);
+  -webkit-mask-image:linear-gradient(180deg,#000 78%,transparent 100%);mask-image:linear-gradient(180deg,#000 78%,transparent 100%);
+}
+.chao{position:absolute;left:0;right:0;bottom:0;height:90px;z-index:5;background:linear-gradient(180deg,transparent,#000);pointer-events:none}
+.vidro{position:absolute;z-index:6;bottom:15%;width:min(340px,30vw);padding:22px;border-radius:18px;text-align:left;
+  background:rgba(10,11,16,.62);border:1px solid var(--line2);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 24px 50px -20px rgba(0,0,0,.9)}
+.vidro.esq{left:max(24px,calc(50% - 560px))}
+.vidro.dir{right:max(24px,calc(50% - 560px))}
+.vidro .btn{width:100%;min-height:64px;padding:8px 18px 8px 8px;font-size:18px}
+.garante{display:flex;align-items:center;gap:12px;margin-top:14px;font-size:15px;line-height:1.35;color:#fff}
+.garante svg{flex:none}
+.ia{display:flex;align-items:center;gap:14px;font-size:17px;line-height:1.4;color:#fff}
+.ia strong{font-weight:600}
+.cad{width:40px;height:46px;flex:none;overflow:visible;filter:drop-shadow(0 6px 16px rgba(255,90,30,.4))}
+.cad-arco{transform-origin:46px 34px;animation:abre 4.2s var(--ease) infinite}
+.cad-corpo{transform-origin:32px 50px;animation:treme 4.2s ease-in-out infinite}
+@keyframes abre{0%,30%{transform:none}38%,82%{transform:translateY(-9px) rotate(-28deg)}92%,100%{transform:none}}
+@keyframes treme{0%,14%,30%,100%{transform:none}18%{transform:rotate(-5deg)}22%{transform:rotate(5deg)}26%{transform:rotate(-3deg)}}
+.flutua{animation:voa 4s ease-in-out infinite}
+@keyframes voa{0%,100%{translate:0 0}50%{translate:0 -7px}}
+@media (max-width:1000px){
+  .palco{height:clamp(330px,72vw,470px)}
+  .faixa-tropa{clip-path:polygon(5% 0,95% 0,100% 100%,0 100%);-webkit-clip-path:polygon(5% 0,95% 0,100% 100%,0 100%)}
+  .vidro{position:relative;left:auto!important;right:auto!important;bottom:auto;width:auto;max-width:480px;margin:0 auto}
+  .ctas{display:grid;gap:12px;padding:0 20px 44px;margin-top:-30px;position:relative;z-index:7}
+  .vidro.dir{order:-1}
+}
+@media (max-width:767px){
+  .hero{padding-top:22px}
+  .topo{gap:12px}.topo>img{height:26px}.topo .vl{height:30px}.gm{gap:8px}.gcm.g-top{width:30px;height:40px}.gm span{font-size:10.5px}.gm strong{font-size:22px}
+  .hero h1{font-size:clamp(33px,9.6vw,46px);padding:0 18px;margin-top:18px}
+  .hero .sub{font-size:16.5px;padding:0 20px}
+  .faixa-tropa{--sl:30px}
+  .faixa-tropa::before{background:radial-gradient(ellipse 34% 70% at 50% 30%,rgba(255,74,38,.4),transparent 70%),linear-gradient(90deg,rgba(0,0,0,.7) 0%,transparent 18%,transparent 82%,rgba(0,0,0,.7) 100%),linear-gradient(180deg,rgba(0,0,0,.3) 0%,transparent 30%,transparent 70%,#000 100%)}
+  .palco{height:clamp(300px,84vw,380px);margin-top:22px}
+  .faixa-tropa{height:70%}
+  .ismael{height:82%}.chao{height:44px}
+  .g-voa{width:44px;left:calc(50% + 64px);top:16%}
+  .ctas{margin-top:20px;gap:14px}
+  .vidro{padding:18px}.ia{font-size:15.5px}
+}
+</style>
+<header class="hero">
+  <div class="bgmil forte" aria-hidden="true"></div>
+  <div class="luz" aria-hidden="true"><i class="az"></i><i class="vm"></i></div>
+  <div class="topo rv"><img src="img/logo-souto.webp" alt="Instituto Souto" width="320" height="127" onerror="this.classList.add('x')"><span class="vl" aria-hidden="true"></span><div class="gm"><span class="gcm g-top"><svg aria-hidden="true"><use href="#badge"/></svg><img src="img/logo-gcm-angra.webp" alt="Brasão da Guarda Civil Municipal de Angra dos Reis" width="185" height="240" onload="this.parentNode.classList.add('ok')" onerror="if(!this.dataset.r){this.dataset.r=1;this.src='https://ap.angra.institutosouto.com.br/img/logo-gcm-angra.webp'}else this.remove()"></span><span>Intensi<span class="g" style="letter-spacing:inherit">vão</span><strong class="g">GCM Angra dos Reis</strong></span></div></div>
+  <h1 class="rv dl2" aria-label="Hackeamos a banca para facilitar a sua aprovação."><span aria-hidden="true"><span id="hack">Hackeamos</span> a banca <span class="g">para facilitar a sua aprovação.</span></span></h1>
+  <p class="sub rv dl3">Em <b>45 dias</b>, você estuda somente o necessário, em cima do padrão da banca do concurso. <b>Mesmo começando do zero. Mesmo com pouco tempo.</b></p>
+  <div class="palco">
+    <div class="faixa-tropa" aria-hidden="true"><div class="trilho" data-guardas></div></div>
+    <div class="brilho" aria-hidden="true"></div>
+    <img class="ismael" src="img/ismael-hero.webp" alt="Prof. Ismael Souto, de braços cruzados" width="592" height="696" fetchpriority="high">
+    <span class="gcm g-voa"><svg aria-hidden="true"><use href="#badge"/></svg><img src="img/logo-gcm-angra.webp" alt="" width="185" height="240" onload="this.parentNode.classList.add('ok')" onerror="if(!this.dataset.r){this.dataset.r=1;this.src='https://ap.angra.institutosouto.com.br/img/logo-gcm-angra.webp'}else this.remove()"></span>
+    <div class="chao" aria-hidden="true"></div>
+  </div>
+  <div class="ctas">
+    <div class="vidro esq flutua">
+      <p class="ia"><svg class="cad" viewBox="0 0 64 72" aria-hidden="true"><defs><linearGradient id="cg" x1="0" y1="0" x2="64" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#fff0c3"/><stop offset=".3" stop-color="#ffd660"/><stop offset=".6" stop-color="#ffa623"/><stop offset="1" stop-color="#e3161b"/></linearGradient></defs><path class="cad-arco" d="M18 34V22a14 14 0 0 1 28 0v12" fill="none" stroke="url(#cg)" stroke-width="6" stroke-linecap="round"/><rect class="cad-corpo" x="8" y="32" width="48" height="36" rx="9" fill="#0c0d12" stroke="url(#cg)" stroke-width="3"/><circle cx="32" cy="47" r="5" fill="url(#cg)"/><path d="M32 50v8" stroke="url(#cg)" stroke-width="4" stroke-linecap="round"/></svg><span>Banca hackeada com <strong class="g">inteligência artificial de ponta, vinda dos Estados Unidos</strong></span></p>
+    </div>
+    <div class="vidro dir">
+      <a class="btn" href="#oferta"><span class="ic"><svg><use href="#i-shield"/></svg></span>Quero entrar no Intensivão</a>
+      <p class="garante"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="url(#gw)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><defs><linearGradient id="gw" x1="0" x2="24" y1="0" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#ffd45a"/><stop offset="1" stop-color="#ff4a26"/></linearGradient></defs><path d="M12 2.5 4 5.5v6c0 5 3.4 8.6 8 10 4.6-1.4 8-5 8-10v-6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span>Garantia de 7 dias<br>Acesso até a prova</span></p>
+    </div>
+  </div>
+</header>
+
+<!-- ================= O TEMPO É CURTO · ficha do concurso ================= -->
+<style>
+.ficha{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px;align-items:center}
+.ficha .nota{margin-top:26px;padding-left:16px;border-left:2px solid rgba(255,162,31,.6);font-size:15px;line-height:1.6;color:var(--gray)}
+.painel{border-radius:20px;border:1px solid var(--line2);background:rgba(13,15,20,.85)}
+.painel .lin{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:22px;padding:22px 26px;border-top:1px solid var(--line);transition:background .3s}
+.painel .lin:first-of-type{border-top:0}
+.painel .lin:hover{background:rgba(255,106,26,.06)}
+.painel b{font-family:var(--disp);font-weight:700;font-size:clamp(32px,3.6vw,46px);line-height:1;letter-spacing:-.02em;white-space:nowrap;min-width:6.4ch}
+.painel span{font-size:16.5px;line-height:1.4;color:var(--soft)}
+@media (max-width:900px){.ficha{grid-template-columns:1fr;gap:34px}}
+@media (max-width:480px){.painel .lin{grid-template-columns:1fr;gap:6px;padding:18px 20px}.painel b{min-width:0}}
+</style>
+<section class="sec">
+  <div class="c ficha">
+    <div>
+      <h2 class="tit rv">O tempo é curto. <span class="g">Nós encurtamos o caminho.</span></h2>
+      <p class="lead rv dl1">O edital da Guarda de Angra dos Reis está na rua, e você não precisa estudar tudo. Precisa estudar o que a banca do concurso costuma cobrar.</p>
+      <p class="nota rv dl2">Banca organizadora: IDIB. Taxa de R$ 133. Altura mínima de 1,60 m (homens) e 1,55 m (mulheres). CNH categoria AB exigida na posse.</p>
+    </div>
+    <div class="painel mira rv dl1"><i></i><i></i><i></i><i></i>
+      <div class="lin"><b class="g">R$ 5.033,95</b><span>salário inicial com periculosidade</span></div>
+      <div class="lin"><b class="g">200 + 250</b><span>vagas imediatas e cadastro reserva</span></div>
+      <div class="lin"><b class="g">Nível médio</b><span>a partir de 18 anos, sem idade máxima</span></div>
+      <div class="lin"><b class="g">31/01/2027</b><span>prova com 60 questões e redação</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PARA VOCÊ QUE · painel dividido ================= -->
+<style>
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:46px;border-radius:22px;border:1px solid var(--line2);background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.01));overflow:hidden}
+.tri article{position:relative;padding:34px 30px 36px;border-left:1px solid var(--line2);transition:background .4s}
+.tri article:first-child{border-left:0}
+.tri article:hover{background:rgba(255,106,26,.06)}
+.tri article::before{content:"";position:absolute;left:30px;right:30px;top:0;height:2px;background:var(--grad);transform:scaleX(0);transform-origin:left;transition:transform .6s var(--ease)}
+.tri article:hover::before{transform:none}
+.tri .ic{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;border:1px dashed rgba(255,162,31,.55);position:relative}
+.tri .ic::after{content:"";position:absolute;inset:6px;border-radius:50%;background:rgba(255,106,26,.12)}
+.tri .ic svg{position:relative;z-index:1;width:24px;height:24px;stroke:#ffa623;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tri h3{margin-top:22px;font-family:var(--disp);font-size:28px;line-height:1.05;font-weight:700;letter-spacing:-.01em}
+.tri p{margin-top:10px;font-size:16px;line-height:1.6;color:var(--gray)}
+@media (max-width:860px){.tri{grid-template-columns:1fr}.tri article{border-left:0;border-top:1px solid var(--line2);padding:28px 24px}.tri article:first-child{border-top:0}}
+</style>
+<section class="sec light">
+  <span class="notch" aria-hidden="true"></span>
+  <div class="c">
+    <h2 class="tit ct rv">O Intensivão é <span class="g">para você que:</span></h2>
+    <div class="tri rv dl1">
+      <article><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></div><h3>Está começando do zero</h3><p>Você não precisa saber por onde começar. O caminho já está pronto: é só abrir o dia e seguir.</p></article>
+      <article><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg></div><h3>Tem pouco tempo para estudar</h3><p>Trabalho, família, rotina cheia? O excesso nós já cortamos. Seu tempo vai só para o necessário.</p></article>
+      <article><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div><h3>Quer acelerar a aprovação</h3><p>Use o que descobrimos da banca para ir direto ao que tem mais chance de cair na sua prova.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= HACKEAR A BANCA · dossiê à esquerda + linha do tempo ================= -->
+<style>
+.hk{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:60px;align-items:start}
+.hk-txt{order:2}
+.linha{list-style:none;position:relative;margin-top:36px;display:grid;gap:30px}
+.linha::before{content:"";position:absolute;left:23px;top:8px;bottom:8px;width:2px;background:linear-gradient(180deg,#ffd660,#ff4a26 70%,transparent)}
+.linha li{position:relative;display:grid;grid-template-columns:48px minmax(0,1fr);gap:18px}
+.linha .n{position:relative;z-index:1;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:#000;border:2px solid #ffa623;font-family:var(--disp);font-weight:700;font-size:22px;color:#ffd660;box-shadow:0 0 0 6px #000,0 0 24px rgba(255,106,26,.35)}
+.linha h3{font-family:var(--disp);font-size:25px;line-height:1.1;font-weight:700;letter-spacing:-.01em;padding-top:9px}
+.linha p{margin-top:6px;font-size:16.5px;line-height:1.55;color:var(--gray)}
+.dossie{padding:30px 28px}
+.dossie .cab{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-bottom:18px;border-bottom:1px dashed var(--line2)}
+.dossie h3{font-family:var(--disp);font-size:34px;line-height:1;font-weight:700;letter-spacing:-.01em}
+.dossie .cab small{display:block;margin-top:6px;font-size:15px;color:var(--gray)}
+.dossie .rec{width:12px;height:12px;border-radius:50%;background:var(--vm);box-shadow:0 0 12px var(--vm);animation:blink 1.4s steps(2) infinite;flex:none}
+.dossie .q{margin-top:18px;font-weight:600;font-size:16px}
+.tranca{list-style:none;margin-top:6px}
+.tranca li{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px solid var(--line);font-size:16.5px;line-height:1.35}
+.tranca svg{flex:none;width:18px;height:18px;stroke:#ffa623;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.aluno{margin-top:22px;display:flex;align-items:center;gap:14px;border-radius:12px;padding:15px 18px;background:var(--grad-btn);color:#1a0904;font-weight:700;font-size:16.5px;line-height:1.3}
+.aluno .cad{width:30px;height:34px;filter:none}
+.prova{position:relative;margin-top:56px;padding:30px 32px 30px 96px;border-radius:18px;border:1px solid rgba(255,122,38,.35);background:linear-gradient(90deg,rgba(255,106,26,.14),rgba(255,106,26,.02));font-size:18.5px;line-height:1.55}
+.prova svg{position:absolute;left:30px;top:30px;width:40px;height:40px}
+.prova strong{font-weight:700}
+@media (max-width:900px){.hk{grid-template-columns:1fr;gap:40px}.hk-txt{order:0}}
+@media (max-width:767px){.linha h3{font-size:22px}.dossie{padding:24px 20px}.prova{font-size:16.5px;padding:74px 20px 22px}.prova svg{left:20px;top:22px}}
+</style>
+<section class="sec">
+  <div class="c">
+    <div class="hk">
+      <div class="hk-txt">
+        <h2 class="tit rv">O que é <span class="g">hackear a banca?</span></h2>
+        <p class="lead rv dl1">Toda banca tem um padrão. Nós descobrimos o de quem faz a sua prova: o que ela prefere cobrar, o que repete e onde tenta derrubar o candidato.</p>
+        <ol class="linha">
+          <li class="rv"><span class="n">1</span><div><h3>A inteligência artificial leu a banca</h3><p>Com tecnologia de ponta vinda dos Estados Unidos, analisamos milhares de questões que a banca já aplicou.</p></div></li>
+          <li class="rv dl1"><span class="n">2</span><div><h3>Cruzamos com o edital</h3><p>Comparamos o que ela já cobrou com cada item do edital de Angra.</p></div></li>
+          <li class="rv dl2"><span class="n">3</span><div><h3>Cortamos o excesso</h3><p>O que não ajuda você a pontuar ficou de fora. O necessário virou um plano de 45 dias, pronto para seguir.</p></div></li>
+        </ol>
+      </div>
+      <div class="card mira dossie rv"><i></i><i></i><i></i><i></i>
+        <div class="cab"><div><h3 class="g">Raio-X da banca</h3><small>GCM Angra dos Reis</small></div><span class="rec" aria-hidden="true"></span></div>
+        <p class="q g">O que você vai descobrir:</p>
+        <ul class="tranca">
+          <li><span>O que mais cai em cada matéria</span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></li>
+          <li><span>Os assuntos que a banca gosta de repetir</span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></li>
+          <li><span>Onde estão os pontos que mais valem</span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></li>
+          <li><span>O que está no edital e ela nunca cobrou</span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></li>
+          <li><span>O que você pode deixar de lado</span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></li>
+          <li><span>A ordem certa para estudar</span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></li>
+        </ul>
+        <p class="aluno"><svg class="cad" viewBox="0 0 64 72" aria-hidden="true"><path class="cad-arco" d="M18 34V22a14 14 0 0 1 28 0v12" fill="none" stroke="#1a0904" stroke-width="6" stroke-linecap="round"/><rect class="cad-corpo" x="8" y="32" width="48" height="36" rx="9" fill="#1a0904"/><circle cx="32" cy="47" r="5" fill="#ffb13a"/><path d="M32 50v8" stroke="#ffb13a" stroke-width="4" stroke-linecap="round"/></svg>As respostas são só para alunos do Intensivão</p>
+      </div>
+    </div>
+    <p class="prova rv"><svg viewBox="0 0 24 24" fill="none" stroke="url(#gw)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="#ff7a26" stroke="none"/></svg><strong class="g">Já fizemos isso antes.</strong> Na Guarda de Duque de Caxias, com a mesma banca, o Prof. Ismael apontou as matérias antes de o edital sair. Quando ele foi publicado, as matérias bateram.</p>
+  </div>
+</section>
+
+<!-- ================= FAIXA DA TROPA ================= -->
+<style>
+.tropa2{position:relative;height:clamp(150px,17vw,220px);overflow:hidden;background:#000}
+.tropa2 .trilho{animation-direction:reverse}
+.tropa2 .pn{--sl:40px}
+.tropa2::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#000,transparent 16%,transparent 84%,#000),linear-gradient(180deg,#000 0%,rgba(0,0,0,.2) 25%,rgba(0,0,0,.2) 75%,#000 100%)}
+</style>
+<div class="tropa2" aria-hidden="true"><div class="trilho" data-guardas></div></div>
+
+<!-- ================= COMPARE · frente a frente ================= -->
+<style>
+.vs{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin-top:46px;border-radius:22px;border:1px solid var(--line2)}
+.vs>div:first-child{border-radius:22px 0 0 22px}.vs>div:last-child{border-radius:0 22px 22px 0}
+.vs>div{padding:36px 34px}
+.vs .comum{background:rgba(255,255,255,.02)}
+.vs .comum h3,.vs .comum li{color:var(--gray)}
+.vs .nosso{background:linear-gradient(160deg,rgba(255,106,26,.18),rgba(227,22,27,.05) 60%,rgba(0,0,0,0));border-left:1px solid rgba(255,122,38,.4)}
+.vs h3{font-family:var(--disp);font-size:36px;line-height:1;font-weight:700;letter-spacing:-.01em}
+.vs .ok{margin-top:26px}
+.vs .nosso{position:relative;padding-left:64px}
+.raio{position:absolute;left:0;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;display:grid;place-items:center;background:#000;border:2px solid #ffa623;box-shadow:0 0 0 8px rgba(0,0,0,.8),0 0 30px rgba(255,106,26,.5);z-index:2}
+.raio svg{width:26px;height:26px}
+@media (max-width:767px){.vs{grid-template-columns:1fr}.vs>div{padding:28px 22px}.vs .nosso{border-left:0;border-top:1px solid rgba(255,122,38,.4)}.vs>div:first-child{border-radius:22px 22px 0 0}.vs>div:last-child{border-radius:0 0 22px 22px}.vs .nosso{padding:44px 22px 28px}.raio{width:52px;height:52px;left:50%;top:0;margin:-26px 0 0 -26px}}
+</style>
+<section class="sec light">
+  <div class="c">
+    <h2 class="tit ct rv">Sem enrolação. <span class="g">Compare.</span></h2>
+    <div class="vs rv dl1">
+      <div class="comum"><h3>Curso comum</h3><ul class="ok">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="#ff4d4d" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>Centenas de aulas e nenhum caminho</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="#ff4d4d" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>Todo assunto tratado com o mesmo peso</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="#ff4d4d" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>Conteúdo genérico, feito para qualquer banca</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="#ff4d4d" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>Você decide sozinho o que estudar a cada dia</li>
+      </ul></div>
+      <div class="nosso"><span class="raio" aria-hidden="true"><svg viewBox="0 0 24 24" fill="url(#gw)"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span><h3 class="g">Intensivão</h3><ul class="ok">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="url(#gw)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>45 dias com começo, meio e fim</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="url(#gw)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Só o necessário, no padrão da banca</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="url(#gw)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Serve para quem começa do zero e tem pouco tempo</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="url(#gw)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Você abre o dia e já sabe o que fazer</li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 45 DIAS · tela em perspectiva ================= -->
+<style>
+.dias{text-align:center}
+.dias .lead{margin-left:auto;margin-right:auto}
+.dias .acao{margin-top:30px}
+.persp{perspective:1400px;margin-top:56px}
+.tela{position:relative;aspect-ratio:8/5;border-radius:16px;overflow:hidden;background:#0b0c11;box-shadow:0 0 0 1px var(--line2),0 40px 80px -30px rgba(0,0,0,.95)}
+.tela::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:28px 28px}
+.tela img{position:relative;width:100%;height:100%;object-fit:cover;background-size:cover;background-position:center}
+.grande{max-width:920px;margin:0 auto;overflow:visible;transform:rotateX(var(--rx,18deg));transform-origin:50% 100%;box-shadow:0 0 0 1px var(--line2),0 40px 80px -30px rgba(0,0,0,.95),0 0 90px -20px rgba(255,74,38,.4)}
+.grande img{border-radius:16px}
+@media (max-width:767px){.persp{margin-top:40px}}
+</style>
+<section class="sec">
+  <div class="c dias">
+    <h2 class="tit ct rv">45 dias com foco <span class="g">no que realmente cai</span></h2>
+    <p class="lead rv dl1">Ao hackear a banca, montamos uma sequência de estudos que prioriza os assuntos mais cobrados e as tendências de prova. São seis semanas e uma reta final: é só abrir o dia e estudar.</p>
+    <div class="acao rv dl2"><a class="btn" href="#oferta"><span class="ic"><svg><use href="#i-shield"/></svg></span>Começar meu dia 1</a></div>
+    <div class="persp"><div class="tela grande mira" id="grande"><i></i><i></i><i></i><i></i><img src="img/demo-semanas.webp" alt="Área do aluno com as capas das semanas 1 a 6 e da reta final do Intensivão" loading="lazy" style="background-image:url(img/capa-semanas.jpg)" onerror="this.classList.add('x')"></div></div>
+  </div>
+</section>
+
+<!-- ================= POR DENTRO · bento ================= -->
+<style>
+.bento{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:46px}
+.bx{display:flex;flex-direction:column;padding:16px;border-radius:20px;border:1px solid var(--line2);background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.01));transition:border-color .4s,transform .4s var(--ease)}
+.bx:hover{border-color:rgba(255,122,38,.45);transform:translateY(-3px)}
+.bx .tela{order:-1;box-shadow:0 0 0 1px var(--line)}
+.bx h3{margin-top:16px;font-family:var(--disp);font-size:26px;line-height:1.05;font-weight:700;letter-spacing:-.01em}
+.bx p{margin-top:6px;font-size:15.5px;line-height:1.5;color:var(--gray)}
+.b1{grid-column:span 2;grid-row:span 2}.b1 .tela{aspect-ratio:auto;flex:1;min-height:300px}.b1 h3{font-size:34px}
+.b2{grid-column:span 2}.b2 .tela{aspect-ratio:16/7}
+.b3{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px;align-items:center}.b3 .tela{aspect-ratio:16/6}.b3 h3{margin-top:0;font-size:34px}
+.inc{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:16px}
+.inc .card{padding:28px 26px}
+.inc h3{font-family:var(--disp);font-size:30px;line-height:1.02;font-weight:700;letter-spacing:-.01em}
+.inc p{margin-top:10px;font-size:16px;line-height:1.5;color:var(--soft)}
+.inc .ok{margin-top:16px}.inc .ok li{font-size:16px}
+.red{border-color:rgba(255,122,38,.45);background:linear-gradient(180deg,rgba(255,106,26,.14),rgba(255,106,26,.02))}
+.mats{margin-top:46px}
+.mats h3{font-size:19px;font-weight:600;text-align:center}
+.mq-row{margin-top:16px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.mq-row ul{list-style:none;display:flex;gap:10px;width:max-content;animation:mq 40s linear infinite}
+.mq-row:hover ul{animation-play-state:paused}
+.mq-row li{flex:none;margin-right:0;padding:11px 18px;border-radius:10px;border:1px solid var(--line2);background:rgba(255,255,255,.03);font-size:15.5px;color:#fff;white-space:nowrap}
+.mq-row li::before{content:"";display:inline-block;width:7px;height:7px;margin-right:10px;border-radius:50%;background:var(--grad-btn);vertical-align:middle}
+@media (max-width:960px){.bento{grid-template-columns:repeat(2,minmax(0,1fr))}.b1{grid-row:auto}.b1 .tela{min-height:0;aspect-ratio:8/5}.inc{grid-template-columns:1fr}}
+@media (max-width:600px){.bento{grid-template-columns:1fr}.b1,.b2,.b3{grid-column:auto}.b3{display:flex}.b3 .tela{aspect-ratio:8/5}.b3 h3{margin-top:16px;font-size:26px}.b2 .tela{aspect-ratio:8/5}.b1 h3{font-size:28px}}
+</style>
+<section class="sec light">
+  <div class="c">
+    <h2 class="tit ct rv">Veja o Intensivão <span class="g">por dentro</span></h2>
+    <p class="lead ct rv dl1">Telas reais da área do aluno. Você estuda pelo celular ou pelo computador.</p>
+    <div class="bento">
+      <div class="bx b1 rv"><h3 class="g">Videoaulas</h3><p>Aulas gravadas, direto no assunto do dia.</p><div class="tela"><img src="img/demo-aula.webp" alt="Videoaula do Estatuto Geral das Guardas Municipais em reprodução" loading="lazy" style="background-image:url(img/capa-aula.jpg)" onerror="this.classList.add('x')"></div></div>
+      <div class="bx b2 rv dl1"><h3 class="g">Apostilas em PDF</h3><p>O essencial de cada tema para ler e revisar.</p><div class="tela"><img src="img/demo-apostila.webp" alt="Páginas da apostila do Estatuto Geral das Guardas Municipais" loading="lazy" style="background-image:url(img/capa-apostila.jpg)" onerror="this.classList.add('x')"></div></div>
+      <div class="bx rv dl1"><h3 class="g">Listas de questões</h3><p>Treino do assunto logo depois de estudar, com comentários.</p><div class="tela"><img src="img/demo-questoes.webp" alt="Aluno marcando uma alternativa em uma questão" loading="lazy" style="background-image:url(img/capa-questoes.jpg)" onerror="this.classList.add('x')"></div></div>
+      <div class="bx rv dl2"><h3 class="g">Flashcards</h3><p>Você responde, vira o cartão e fixa o conteúdo.</p><div class="tela"><img src="img/demo-flashcards.webp" alt="Flashcard virando da pergunta para a resposta" loading="lazy" style="background-image:url(img/capa-flashcards.jpg)" onerror="this.classList.add('x')"></div></div>
+      <div class="bx b3 rv dl2"><div><h3 class="g">Mapas mentais</h3><p>O assunto em um esquema visual, fácil de revisar.</p></div><div class="tela"><img src="img/demo-mapa.webp" alt="Mapa mental de uma aula" loading="lazy" style="background-image:url(img/capa-mapa.jpg)" onerror="this.classList.add('x')"></div></div>
+    </div>
+    <div class="inc">
+      <div class="card mira red rv"><i></i><i></i><i></i><i></i><h3 class="g">Redação Nota Máxima</h3><p>A prova tem redação, e você também vai chegar preparado para ela. Está incluso:</p>
+        <ul class="ok">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="url(#gw)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Curso de Redação Nota Máxima</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="url(#gw)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Correção individualizada das suas redações</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="url(#gw)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Lista com 30 temas para treinar</li>
+        </ul></div>
+      <div class="card rv dl1"><h3 class="g">Raio-X da banca</h3><p>O estudo completo da banca, liberado na sua área.</p></div>
+      <div class="card rv dl2"><h3 class="g">Edital verticalizado</h3><p>Cada item do edital para você acompanhar o avanço.</p></div>
+    </div>
+    <div class="mats rv"><h3>Matérias da prova objetiva</h3>
+      <div class="mq-row"><ul id="mats"></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= APROVADOS · vídeos + mural rolando ================= -->
+<style>
+.farda{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:56px;align-items:center}
+.deps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.dep{position:relative;aspect-ratio:9/16;border-radius:18px;overflow:hidden;background:#0b0c12 center/cover;cursor:pointer;isolation:isolate;box-shadow:0 26px 50px -26px rgba(0,0,0,.9),0 0 0 1px rgba(255,255,255,.08)}
+.dep:nth-child(2){margin-top:44px}
+.dep video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.dep::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.4) 0%,transparent 26%,transparent 50%,rgba(0,0,0,.92) 100%);pointer-events:none;transition:opacity .3s}
+.dep .recd{position:absolute;left:14px;top:14px;z-index:2;width:9px;height:9px;border-radius:50%;background:#ff2d3a;box-shadow:0 0 8px #ff2d3a;animation:blink 1.4s steps(2) infinite}
+.dep .play{position:absolute;left:50%;top:40%;z-index:2;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:grid;place-items:center;transition:transform .3s var(--ease),opacity .3s}
+.dep .play::before{content:"";margin-left:5px;border-left:16px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent}
+.dep:hover .play{transform:scale(1.08)}
+.dep figcaption{position:absolute;left:14px;right:14px;bottom:14px;z-index:2;transition:opacity .3s}
+.dep figcaption b{display:block;font-family:var(--disp);font-size:28px;line-height:1;font-weight:700}
+.dep figcaption small{display:block;margin-top:4px;font-size:12.5px;color:var(--soft)}
+.dep figcaption q{display:block;margin-top:8px;font-size:14.5px;line-height:1.4;color:#fff}
+.dep.playing::after,.dep.playing .play,.dep.playing figcaption{opacity:0}
+.muro{margin-top:64px}
+.muro>p{text-align:center;font-weight:600;font-size:17px;padding:0 20px}
+.linha-f{margin-top:18px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.linha-f+.linha-f{margin-top:12px}
+.fx{display:flex;gap:12px;width:max-content;animation:mq 50s linear infinite}
+.linha-f+.linha-f .fx{animation-direction:reverse}
+.ft{flex:none;width:170px;aspect-ratio:3/4;border-radius:14px;overflow:hidden;background:#0d0f14;box-shadow:0 0 0 1px var(--line2);position:relative}
+.ft::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:20px 20px}
+.ft img{position:relative;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+@media (max-width:900px){.farda{grid-template-columns:1fr;gap:34px}.deps{max-width:520px;width:100%;margin:0 auto}}
+@media (max-width:480px){.deps{gap:12px}.dep figcaption b{font-size:22px}.dep figcaption q{font-size:13px}.dep figcaption small{font-size:11px}.ft{width:130px}}
+</style>
+<section class="sec">
+  <div class="bgmil" aria-hidden="true"></div>
+  <div class="c">
+    <div class="farda">
+      <div>
+        <h2 class="tit rv">Eles já <span class="g">vestem a farda</span></h2>
+        <p class="lead rv dl1">Fernando e Fernanda passaram na Guarda de Duque de Caxias, concurso da mesma banca de Angra. Dê o play e ouça.</p>
+      </div>
+      <div class="deps rv dl1">
+        <figure class="dep" tabindex="0" role="button" aria-label="Depoimento em vídeo: Fernando" style="background-image:url(https://siteoficial.institutosouto.com.br/img/dep1-poster.webp)"><video playsinline preload="none" poster="https://siteoficial.institutosouto.com.br/img/dep1-poster.webp" data-src="https://siteoficial.institutosouto.com.br/video/dep1.mp4"></video><span class="recd"></span><span class="play"></span><figcaption><b class="g">Fernando</b><small>Aluno aprovado na GM Duque de Caxias</small><q>Eu segui a estratégia, segui a dica e deu certo, graças a Deus.</q></figcaption></figure>
+        <figure class="dep" tabindex="0" role="button" aria-label="Depoimento em vídeo: Fernanda" style="background-image:url(https://siteoficial.institutosouto.com.br/img/dep2-poster.webp)"><video playsinline preload="none" poster="https://siteoficial.institutosouto.com.br/img/dep2-poster.webp" data-src="https://siteoficial.institutosouto.com.br/video/dep2.mp4"></video><span class="recd"></span><span class="play"></span><figcaption><b class="g">Fernanda</b><small>Aluna aprovada na GM Duque de Caxias</small><q>Disciplina, foco, determinação, não parar.</q></figcaption></figure>
+      </div>
+    </div>
+  </div>
+  <div class="muro rv"><p>Alunos do Prof. Ismael aprovados em Guardas Municipais</p>
+    <div class="linha-f"><div class="fx" id="fx1"></div></div>
+    <div class="linha-f"><div class="fx" id="fx2"></div></div>
+  </div>
+</section>
+
+<!-- ================= PROFESSOR · anel de aulas (V2) ================= -->
+<style>
+.prof-w{position:relative;padding:84px 0 40px;overflow:hidden;background:var(--bg);isolation:isolate;border-top:1px solid var(--line)}
+.prof-w::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:56px 56px;background-position:center;-webkit-mask-image:radial-gradient(ellipse 80% 70% at 50% 35%,#000 30%,transparent 100%);mask-image:radial-gradient(ellipse 80% 70% at 50% 35%,#000 30%,transparent 100%)}
+.anel{position:relative;max-width:1100px;height:470px;margin:0 auto}
+.anel .bg{position:absolute;left:50%;top:40px;width:640px;height:420px;margin-left:-320px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,106,26,.24),transparent)}
+.foto{position:absolute;left:50%;top:0;width:360px;height:430px;margin-left:-180px;z-index:50;border-radius:18px;overflow:hidden;background:radial-gradient(ellipse at 50% 30%,#2a1208,#0b0c11 70%);box-shadow:0 40px 70px -35px rgba(0,0,0,.9),0 0 0 1px rgba(255,255,255,.12)}
+.foto img{width:100%;height:100%;object-fit:cover;object-position:center 8%}
+.arc{position:absolute;z-index:55;left:50%;top:22px;width:300px;height:300px;margin-left:-150px;pointer-events:none}
+.arc text{font-family:var(--sans);font-size:10px;font-weight:500;letter-spacing:.24em;fill:rgba(255,255,255,.85);text-transform:uppercase}
+.ring-w{position:absolute;left:50%;top:215px;width:0;height:0}
+.vc{position:absolute;left:-100px;top:-60px;width:200px;height:120px;border-radius:10px;overflow:hidden;background:#11131a url(img/aula-1.webp) center/cover;will-change:transform,opacity;box-shadow:0 18px 34px -16px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.1)}
+.vc video{width:100%;height:100%;object-fit:cover}
+.vc::after{content:"";position:absolute;left:8px;bottom:8px;width:22px;height:22px;border-radius:50%;background:rgba(0,0,0,.55) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 7v10l8-5z' fill='%23fff'/%3E%3C/svg%3E") center/14px no-repeat}
+.prof-c{position:relative;z-index:4;max-width:1000px}
+.div{height:1px;background:var(--line2)}
+.prof-tit{padding:28px 0;text-align:center}
+.sel{--p:100%;display:inline;font-family:var(--disp);font-weight:700;font-size:clamp(34px,5.2vw,64px);line-height:1.02;letter-spacing:-.03em;
+  background-image:linear-gradient(90deg,#fff 0 50%,rgba(255,255,255,.14) 50% 100%);background-size:200% 100%;background-position:var(--p) 0;-webkit-background-clip:text;background-clip:text;color:transparent}
+.sel.s2{background-image:linear-gradient(90deg,transparent 0 50%,rgba(255,255,255,.14) 50% 100%),var(--grad);background-size:200% 100%,100% 100%;background-position:var(--p) 0,0 0}
+.prof-txt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:60px;margin-top:34px;align-items:start}
+.prof-txt>p{font-size:19px;line-height:1.6;color:var(--soft)}
+@media (max-width:767px){
+  .anel{height:380px}.anel .bg{width:420px;margin-left:-210px}
+  .foto{width:260px;height:320px;margin-left:-130px}
+  .arc{width:220px;height:220px;margin-left:-110px;top:14px}.arc text{font-size:12px}
+  .ring-w{top:165px}
+  .vc{left:-42px;top:-25px;width:84px;height:50px;border-radius:5px}.vc::after{width:14px;height:14px;left:4px;bottom:4px;background-size:10px}
+  .prof-w{padding:64px 0 20px}
+  .prof-txt{grid-template-columns:1fr;gap:22px}.prof-txt>p{font-size:17px;text-align:center}
+}
+</style>
+<div class="prof-w">
+  <div class="bgmil" aria-hidden="true"></div>
+  <div class="anel" id="anel">
+    <div class="bg" aria-hidden="true"></div>
+    <div class="ring-w" aria-hidden="true"><div id="ring"></div></div>
+    <svg class="arc" viewBox="0 0 300 300" aria-hidden="true"><defs><path id="ar1" d="M44,190 A110,110 0 0 1 128,42"/><path id="ar2" d="M172,42 A110,110 0 0 1 256,190"/></defs><text><textPath href="#ar1" startOffset="4%">Instituto Souto</textPath></text><text><textPath href="#ar2" startOffset="14%">Ismael Souto</textPath></text></svg>
+    <div class="foto"><img src="img/prof-ismael-azul.webp" alt="Prof. Ismael Souto" width="705" height="801" onerror="this.onerror=null;this.src='img/ismael-hero.webp'"></div>
+  </div>
+  <div class="c prof-c">
+    <div class="div"></div>
+    <div class="prof-tit"><h2><span class="sel s1">Quem hackeou a banca: </span><span class="sel s2">Prof. Ismael Souto</span></h2></div>
+    <div class="div"></div>
+    <div class="prof-txt">
+      <p class="rv">Especialista em carreiras policiais. Ele já esteve no seu lugar e sabe o que é estudar com pouco tempo.</p>
+      <ul class="ok rv dl1">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="url(#gw)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Mais de 4.000 alunos aprovados em concursos públicos</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="url(#gw)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Aprovado para Oficial e para Soldado da Polícia Militar</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="url(#gw)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Aprovado para Sargento da Aeronáutica</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ================= OFERTA · preço central ================= -->
+<style>
+.oferta{position:relative;max-width:980px;margin:0 auto;padding:50px clamp(22px,4vw,56px) 44px;border-radius:26px;background:#07080b;isolation:isolate;text-align:center}
+.oferta::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:26px;padding:2px;background:var(--grad);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+.oferta::after{content:"";position:absolute;inset:-40px;z-index:-2;border-radius:60px;background:radial-gradient(closest-side,rgba(255,74,38,.22),transparent)}
+.seal{position:absolute;right:-36px;top:-56px;width:170px;height:170px;z-index:3}
+.seal::before{content:"";position:absolute;inset:6px;border-radius:50%;background:#000;box-shadow:0 0 0 1px rgba(255,162,31,.35)}
+.seal svg.rot{position:absolute;inset:0;animation:spin 18s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.seal .core{position:absolute;inset:34px;border-radius:50%;background:var(--grad-btn);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#1a0700;box-shadow:0 18px 40px -12px rgba(208,16,26,.6)}
+.seal .core b{font:700 50px/.85 var(--disp)}
+.seal .core small{font:700 14px var(--disp);letter-spacing:.12em}
+.oferta h2{font-family:var(--disp);font-weight:700;font-size:clamp(54px,7vw,84px);line-height:.92;letter-spacing:-.03em;text-transform:uppercase}
+.oferta .para{margin-top:8px;font-size:19px;color:var(--soft)}
+.preco{display:inline-grid;justify-items:center;margin-top:26px;padding:26px 40px 28px;border-radius:20px;border:1px dashed rgba(255,162,31,.5);background:rgba(255,106,26,.05)}
+.preco .x12{font-size:19px}
+.preco .val{font-family:var(--disp);font-weight:700;font-size:clamp(74px,11vw,124px);line-height:.92;letter-spacing:-.03em;white-space:nowrap}
+.preco .vista{margin-top:10px;font-size:20px}
+.pix{margin-top:16px;padding:12px 18px;border-radius:12px;background:rgba(255,106,26,.12);border:1px solid rgba(255,122,38,.4);font-size:18px;line-height:1.35}
+.pix strong{font-weight:700}
+.oferta .ok{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 30px;margin:36px auto 0;max-width:760px;text-align:left}
+.of-cta{max-width:560px;margin:36px auto 0;display:grid;gap:14px}
+.of-cta .btn{min-height:70px;font-size:22px}
+.of-cta p{font-size:16px;line-height:1.55;color:var(--gray)}
+.of-cta p strong{color:#fff;font-weight:600}
+@media (max-width:1100px){.oferta{padding-top:84px}.seal{right:50%;margin-right:-70px;top:-74px;width:140px;height:140px}.seal .core{inset:28px}.seal .core b{font-size:40px}}
+@media (max-width:767px){.oferta{padding:64px 18px 30px}.seal{right:50%;margin-right:-62px;top:-70px;width:124px;height:124px}.seal .core{inset:26px}.seal .core b{font-size:36px}.seal .core small{font-size:11px}.oferta .ok{grid-template-columns:1fr}.preco{padding:20px 14px 22px;width:100%}.pix{font-size:16px}.of-cta .btn{font-size:18px;min-height:62px}}
+</style>
+<section class="sec" id="oferta">
+  <div class="bgmil" aria-hidden="true"></div>
+  <div class="c">
+    <div class="oferta rv">
+      <div class="seal" role="img" aria-label="Garantia de 7 dias"><svg class="rot" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="circ" d="M100,100 m-86,0 a86,86 0 1,1 172,0 a86,86 0 1,1 -172,0"/></defs><text font-family="ui-monospace,Menlo,monospace" font-size="12.5" font-weight="700" letter-spacing="3" fill="#ffa21f"><textPath href="#circ">GARANTIA • COMPRA SEGURA • SEM RISCO • GARANTIA • SEM RISCO •</textPath></text></svg><div class="core"><b>7</b><small>DIAS</small></div></div>
+      <h2>Intensi<span class="g">vão</span></h2>
+      <p class="para">para a Guarda de Angra dos Reis</p>
+      <div class="preco">
+        <p class="x12">12x de</p>
+        <div class="val g">R$ 30,72</div>
+        <p class="vista">ou R$ 297 à vista no cartão</p>
+        <div class="pix">No Pix sai por <strong class="g">R$ 247</strong>: você economiza R$ 50</div>
+      </div>
+      <ul class="ok">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="url(#gw)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>45 dias de estudo organizados, dia a dia</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="url(#gw)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Videoaulas, apostilas e listas de questões</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="url(#gw)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Flashcards e mapas mentais</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="url(#gw)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><strong>Curso de Redação Nota Máxima</strong></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="url(#gw)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Correção individualizada de redação</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="url(#gw)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Lista com 30 temas de redação</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="url(#gw)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Raio-X da banca e edital verticalizado</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="url(#gw)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Acesso até a data da prova</li>
+      </ul>
+      <div class="of-cta">
+        <a class="btn" href="https://pay.hub.la/9NO0N335XtxPsPzifACH"><span class="ic"><svg><use href="#i-shield"/></svg></span>Garantir minha vaga agora</a>
+        <p><strong>Você tem 7 dias de garantia.</strong> Não é para você? Peça o cancelamento dentro do prazo e receba todo o valor de volta.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ · título fixo + lista ================= -->
+<style>
+.faq-g{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:56px;align-items:start}
+.faq-g .tit{position:sticky;top:30px}
+.faq{display:grid;gap:12px}
+.faq details{border-radius:14px;border:1px solid var(--line2);background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.01));transition:border-color .3s}
+.faq details[open]{border-color:rgba(255,122,38,.45)}
+.faq summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 22px;font-size:18px;line-height:1.35;font-weight:600}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";flex:none;width:30px;height:30px;border-radius:50%;border:1px solid rgba(255,162,31,.5);background:linear-gradient(#ffa21f,#ffa21f) center/12px 2px no-repeat,linear-gradient(#ffa21f,#ffa21f) center/2px 12px no-repeat;transition:transform .3s var(--ease)}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{padding:0 22px 22px;font-size:16.5px;line-height:1.6;color:var(--soft)}
+@media (max-width:860px){.faq-g{grid-template-columns:1fr;gap:30px}.faq-g .tit{position:static;text-align:center}}
+@media (max-width:767px){.faq summary{font-size:16.5px;padding:18px}.faq p{padding:0 18px 18px;font-size:15.5px}}
+</style>
+<section class="sec light">
+  <span class="notch" aria-hidden="true"></span>
+  <div class="c faq-g">
+    <h2 class="tit rv">Perguntas <span class="g">frequentes</span></h2>
+    <div class="faq rv dl1">
+      <details><summary>Dá tempo de estudar até a prova?</summary><p>O Intensivão foi montado em 45 dias, e a prova foi remarcada para 31/01/2027. Se faltarem menos de 45 dias quando você entrar, dá para adiantar mais de um dia por vez. Quanto antes começar, melhor.</p></details>
+      <details><summary>Serve para quem está começando do zero?</summary><p>Sim. Cada dia traz a aula, o material e as questões do assunto, na ordem certa. Você não precisa montar nada: só abrir o dia e estudar.</p></details>
+      <details><summary>Tenho pouco tempo por dia. Consigo acompanhar?</summary><p>Sim, o Intensivão foi pensado para isso. O excesso já foi cortado. Em dia corrido, vá direto à apostila e às questões e deixe a videoaula para quando tiver dúvida.</p></details>
+      <details><summary>O Intensivão tem redação?</summary><p>Sim. Você recebe o Curso de Redação Nota Máxima, a correção individualizada das suas redações e uma lista com 30 temas para treinar.</p></details>
+      <details><summary>O que é a banca do concurso?</summary><p>É a empresa que elabora e aplica a prova. No concurso de Angra dos Reis, é o IDIB. Cada banca tem um jeito próprio de cobrar, e foi esse jeito que nós estudamos.</p></details>
+      <details><summary>Vocês garantem que vai cair na prova?</summary><p>Ninguém pode garantir isso. O que fazemos é estudar o padrão da banca e colocar em primeiro lugar o que ela costuma cobrar.</p></details>
+      <details><summary>Como recebo o acesso e por quanto tempo?</summary><p>Depois da confirmação do pagamento, você entra na área do aluno com o e-mail usado na compra. O acesso vale até a data da prova, marcada para 31/01/2027.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA FINAL ================= -->
+<style>
+.final{position:relative;overflow:hidden;background:var(--grad-btn);padding:56px 0;isolation:isolate}
+.final::before{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgba(26,9,4,.1) 1px,transparent 1px),linear-gradient(90deg,rgba(26,9,4,.1) 1px,transparent 1px);background-size:56px 56px}
+.final .c{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:28px}
+.final h2{flex:1 1 480px;font-family:var(--disp);font-weight:700;font-size:clamp(38px,5vw,64px);line-height:.95;letter-spacing:-.02em;text-transform:uppercase;color:#1a0904;text-wrap:balance}
+@media (max-width:767px){.final{padding:46px 0}}
+</style>
+<section class="final">
+  <div class="c">
+    <h2 class="rv enche">A banca já foi hackeada.<br>Ficou mais fácil para você.</h2>
+    <a class="btn esc rv dl1" href="https://pay.hub.la/9NO0N335XtxPsPzifACH"><span class="ic"><svg><use href="#i-shield"/></svg></span>Entrar no Intensivão</a>
+  </div>
+</section>
+
+<!-- ================= RODAPÉ ================= -->
+<style>
+footer{background:#000;border-top:1px solid var(--line);padding:34px 0}
+footer .c{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px}
+footer .fmarca{display:flex;align-items:center;gap:16px}footer .fmarca>img{width:130px;height:auto}footer .gcm{width:38px;height:52px}
+footer a{font-size:16px;padding:12px 0;text-decoration:none;color:#fff}
+footer a:hover{color:var(--orange)}
+footer p{font-size:14px;color:var(--dim);max-width:520px}
+@media (max-width:767px){footer .c{flex-direction:column;text-align:center}}
+</style>
+<footer>
+  <div class="c">
+    <span class="fmarca"><img src="img/logo-souto.webp" alt="Instituto Souto" width="320" height="127" loading="lazy" onerror="this.classList.add('x')"><span class="gcm g-rod"><svg aria-hidden="true"><use href="#badge"/></svg><img src="img/logo-gcm-angra.webp" alt="Brasão da Guarda Civil Municipal de Angra dos Reis" width="185" height="240" onload="this.parentNode.classList.add('ok')" onerror="if(!this.dataset.r){this.dataset.r=1;this.src='https://ap.angra.institutosouto.com.br/img/logo-gcm-angra.webp'}else this.remove()"></span></span>
+    <a href="https://instagram.com/profismaelsouto">@profismaelsouto</a>
+    <p>© 2026 Instituto Souto. Curso preparatório sem vínculo com a Prefeitura de Angra dos Reis ou com o IDIB.</p>
+  </div>
+</footer>
+
+<script>
+{
+/* ===== CONFIGURE AQUI ===== */
+/* fotos dos guardas que passam atrás do Ismael (troque ou acrescente: img/guarda-5.webp, ...) */
+/* guardas aprovados (as mesmas fotos da página angradosreis.institutosouto.com.br) */
+const APROVADOS_PM = ["Frame-1437253672-1-1-1","Frame-1437253672-1-1-1-1","Frame-1437253672-1-1-2","Frame-1437253672-1-1-3","Frame-1437253672-1-1-4","Frame-1437253672-1-1-5","Frame-1437253672-1-1-6"].map(n => `https://institutosouto.com.br/wp-content/uploads/2026/03/${n}.webp`);
+const APROVADOS_GM = Array.from({length: 24}, (_, i) => `https://institutosouto.com.br/wp-content/webp-express/webp-images/uploads/2026/09/Prancheta-${i + 1}.png.webp`);
+const APROVADOS = []; { let p = 0; APROVADOS_GM.forEach((g, i) => { APROVADOS.push(g); if (i % 3 === 2 && p < APROVADOS_PM.length) APROVADOS.push(APROVADOS_PM[p++]); }); }
+/* reserva caso as fotos acima não carreguem */
+const RESERVA = ["img/guarda-1.webp", "img/guarda-2.webp", "img/guarda-3.webp", "img/guarda-4.webp"];
+/* aulas que giram em volta do professor (mesmos vídeos da V2) */
+const VIDEO_BASE = "https://angradosreis.institutosouto.com.br/video/";
+/* ========================== */
+
+const reduz = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* faixa do topo */
+const av = "Inscrições até 21/12<b>•</b>Prova remarcada para 31/01/2027<b>•</b>200 vagas + 250 de cadastro reserva<b>•</b>";
+document.getElementById("aviso").innerHTML = ("<span>" + av.repeat(3) + "</span>").repeat(2);
+
+/* painéis dos guardas: 8 cópias do conjunto, a animação anda 1/8 (loop sem emenda) */
+const FOTOS = APROVADOS_GM.slice(0, 12);
+const set = FOTOS.map((s, i) => `<div class="pn"><img src="${s}" alt="" width="300" height="400" onerror="this.onerror=null;this.src='${RESERVA[i % RESERVA.length]}'"></div>`).join("");
+document.querySelectorAll("[data-guardas]").forEach((t, k) => {
+  t.innerHTML = set.repeat(8);
+  t.style.setProperty("--dur", (k ? 9 : 7) * FOTOS.length + "s");
+  if (k) t.querySelectorAll("img").forEach(i => i.loading = "lazy");
+});
+
+/* matérias rolando */
+const M = ["Língua Portuguesa","Raciocínio Lógico-Matemático","Informática","Direito Administrativo","Direito Constitucional","Direitos Humanos","Direito Penal","Direito Processual Penal","Legislação Extravagante"];
+document.getElementById("mats").innerHTML = M.map(m => `<li>${m}</li>`).join("") + M.map(m => `<li aria-hidden="true">${m}</li>`).join("");
+
+/* aprovados rolando */
+const ft = (src, i) => `<div class="ft"><img src="${src}" alt="Aluno aprovado com o Prof. Ismael Souto" loading="lazy" onerror="this.onerror=null;this.src='${RESERVA[i % RESERVA.length]}'"></div>`;
+const meio = Math.ceil(APROVADOS.length / 2);
+const a1 = APROVADOS.slice(0, meio).map(ft).join(""), a2 = APROVADOS.slice(meio).map(ft).join("");
+document.getElementById("fx1").innerHTML = a1 + a1;
+document.getElementById("fx2").innerHTML = a2 + a2;
+
+
+/* depoimentos */
+const cards = [...document.querySelectorAll(".dep")];
+const toca = card => {
+  const v = card.querySelector("video");
+  cards.forEach(c => { if (c !== card) c.querySelector("video").pause(); });
+  if (!v.src) { v.src = v.dataset.src; v.controls = true; }
+  if (v.paused) v.play().catch(() => {}); else v.pause();
+};
+cards.forEach(c => {
+  const v = c.querySelector("video");
+  c.addEventListener("click", () => { if (!c.classList.contains("playing")) toca(c); });
+  c.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toca(c); } });
+  v.addEventListener("play", () => c.classList.add("playing"));
+  v.addEventListener("pause", () => c.classList.remove("playing"));
+});
+
+/* anel de aulas girando em volta do professor (igual V2) */
+const N = 8, anel = document.getElementById("anel"), ring = document.getElementById("ring");
+ring.innerHTML = Array.from({length: N}, (_, i) => `<div class="vc"><video muted loop playsinline preload="none" data-src="${VIDEO_BASE}${String(i + 1).padStart(2, "0")}.mp4"></video></div>`).join("");
+const vcs = [...ring.querySelectorAll(".vc")], vids = [...ring.querySelectorAll("video")];
+let ang = 0, last = 0, rodando = false, visivel = false, liberado = false;
+function orbita(t){
+  const dt = last ? Math.min(50, t - last) : 16; last = t;
+  if (!reduz) ang += dt * .00016;
+  const m = innerWidth < 768, cw = m ? 84 : 200, RX = Math.max(60, Math.min(m ? 150 : 360, anel.clientWidth / 2 - cw / 2 - 8)), RY = m ? 30 : 70;
+  vcs.forEach((c, i) => {
+    const a = ang + i * Math.PI * 2 / N, s = Math.sin(a), k = (1 + s) / 2;
+    c.style.transform = `translate3d(${(Math.cos(a) * RX).toFixed(1)}px,${(s * RY - Math.cos(a) * RX * .14).toFixed(1)}px,0) scale(${(.62 + .38 * k).toFixed(3)})`;
+    c.style.opacity = (.35 + .65 * k).toFixed(2);
+    c.style.zIndex = k > .5 ? 60 + Math.round(k * 30) : 10 + Math.round(k * 30);
+    c.style.filter = `blur(${((1 - k) * 1.6).toFixed(2)}px)`;
+  });
+  if (rodando) requestAnimationFrame(orbita);
+}
+const tocarAulas = () => vids.forEach(v => { if (visivel && liberado) { if (!v.src) v.src = v.dataset.src; v.play().catch(() => {}); } else v.pause(); });
+orbita(0);
+new IntersectionObserver(es => es.forEach(e => {
+  visivel = e.isIntersecting; tocarAulas();
+  if (visivel && !rodando) { rodando = true; last = 0; requestAnimationFrame(orbita); } else if (!visivel) rodando = false;
+}), { rootMargin: "200px 0px" }).observe(anel);
+const liberar = () => { if (liberado) return; liberado = true; tocarAulas(); };
+["scroll","pointerdown","touchstart","keydown"].forEach(ev => addEventListener(ev, liberar, { once: true, passive: true }));
+
+/* aparecer ao rolar */
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("on"); io.unobserve(e.target); } }), { rootMargin: "0px 0px -8% 0px" });
+document.querySelectorAll(".sec .rv, .final .rv, .prof-w .rv").forEach(el => io.observe(el));
+
+/* títulos que vão preenchendo letra a letra com o scroll */
+const enche = [...document.querySelectorAll(".tit, .enche")].map(h => {
+  [...h.childNodes].forEach(n => { if (n.nodeType === 3 && n.textContent.trim()) { const sp = document.createElement("span"); sp.className = "fw"; sp.textContent = n.textContent; h.replaceChild(sp, n); } });
+  h.querySelectorAll(".g").forEach(g => { g.classList.remove("g"); g.classList.add("fg"); });
+  h.classList.remove("rv");
+  return { h, partes: [...h.querySelectorAll(".fw,.fg")] };
+});
+function encher(){
+  const vh = innerHeight, fundo = scrollY + vh >= document.documentElement.scrollHeight - 4;
+  enche.forEach(({h, partes}) => {
+    const r = h.getBoundingClientRect(); let p = reduz || fundo ? 1 : (vh * .95 - r.top) / (vh * .4); p = Math.max(0, Math.min(1, p));
+    const tam = partes.map(x => x.textContent.length), tot = tam.reduce((a, b) => a + b, 0); let acc = 0;
+    partes.forEach((x, i) => { const ini = acc / tot, fim = (acc + tam[i]) / tot; acc += tam[i]; const q = Math.max(0, Math.min(1, (p - ini) / (fim - ini))); x.style.setProperty("--p", (100 - 100 * q) + "%"); });
+  });
+}
+/* scroll: título do professor preenchendo + tela dos 45 dias endireitando */
+const s1 = document.querySelector(".sel.s1"), s2 = document.querySelector(".sel.s2"), gr = document.getElementById("grande");
+function quadro(){
+  encher();
+  const vh = innerHeight, r = s1.getBoundingClientRect();
+  let p = reduz ? 1 : (vh - r.top) / (vh * .55); p = Math.max(0, Math.min(1, p));
+  s1.style.setProperty("--p", (100 - 100 * Math.min(1, p / .55)) + "%");
+  s2.style.setProperty("--p", (100 - 100 * Math.max(0, Math.min(1, (p - .5) / .5))) + "%");
+  const g = gr.getBoundingClientRect(); let q = reduz ? 1 : (vh - g.top) / (vh * .7); q = Math.max(0, Math.min(1, q));
+  gr.style.setProperty("--rx", (18 * (1 - q)).toFixed(2) + "deg");
+}
+let tk = false;
+addEventListener("scroll", () => { if (!tk) { tk = true; requestAnimationFrame(() => { quadro(); tk = false; }); } }, { passive: true });
+addEventListener("resize", quadro); quadro();
+
+/* efeito "hackeando" no título */
+if (!reduz) {
+  const el = document.getElementById("hack"), alvo = el.textContent, ch = "#$%&@01<>/*X";
+  const roda = () => { let f = 0; const t = setInterval(() => {
+    el.textContent = alvo.split("").map((c, i) => i < f / 2 ? c : ch[Math.random() * ch.length | 0]).join("");
+    if (++f > alvo.length * 2) { clearInterval(t); el.textContent = alvo; } }, 40); };
+  setTimeout(roda, 700); setInterval(roda, 6000);
+}
+}
+</script>
+</body>
+</html>
